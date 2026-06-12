@@ -2,7 +2,7 @@
 Hospital Emergency Room Analysis Dashboard using Excel, Power Query, Power Pivot and DAX
 
 ## Dashboard Preview
-![Hospital Dashboard](Dashboard.png)
+![Hospital Dashboard](Dashboard.jpg)
 
 # 🏥 Hospital Emergency Room Analysis Dashboard
 
